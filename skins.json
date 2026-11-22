@@ -1,0 +1,32 @@
+[
+ {
+  "id": 191476,
+  "name": "鸣潮",
+  "displayName": "鸣潮-菲比Ver1.0 By Alicia - 菲比Ver1.0",
+  "weaponType": "",
+  "element": "Paperplane",
+  "gender": "Female",
+  "region": "",
+  "rarity": 5,
+  "directory": "chars/char0",
+  "image": "Covers/char0.png",
+  "pmx": "菲比Ver1.0.pmx",
+  "base": "https://carlutic.github.io/paperplane_34/",
+  "noPhysics": true
+ },
+ {
+  "id": 191477,
+  "name": "鸣潮",
+  "displayName": "鸣潮-菲比Ver1.0 By Alicia - 菲比Ver1.0_NoBDSM",
+  "weaponType": "",
+  "element": "Paperplane",
+  "gender": "Female",
+  "region": "",
+  "rarity": 5,
+  "directory": "chars/char0",
+  "image": "Covers/char0.png",
+  "pmx": "菲比Ver1.0_NoBDSM.pmx",
+  "base": "https://carlutic.github.io/paperplane_34/",
+  "noPhysics": true
+ }
+]
