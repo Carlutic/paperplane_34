@@ -11,8 +11,7 @@
   "directory": "chars/char01",
   "image": "Covers/char01.png",
   "pmx": "Serina_1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_34/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_34/"
  },
  {
   "id": 190355,
@@ -26,8 +25,7 @@
   "directory": "chars/char1",
   "image": "Covers/char1.png",
   "pmx": "恶堕光辉.pmx",
-  "base": "https://carlutic.github.io/paperplane_34/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_34/"
  },
  {
   "id": 190356,
@@ -41,8 +39,7 @@
   "directory": "chars/char2",
   "image": "Covers/char2.png",
   "pmx": "恶堕甘雨1.04.pmx",
-  "base": "https://carlutic.github.io/paperplane_34/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_34/"
  },
  {
   "id": 190357,
@@ -56,8 +53,7 @@
   "directory": "chars/char3",
   "image": "Covers/char3.png",
   "pmx": "恶堕绫华1.3.pmx",
-  "base": "https://carlutic.github.io/paperplane_34/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_34/"
  },
  {
   "id": 190358,
@@ -71,8 +67,7 @@
   "directory": "chars/char4",
   "image": "Covers/char4.png",
   "pmx": "黑海岸見習護士-椿 ver 1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_34/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_34/"
  },
  {
   "id": 190359,
@@ -86,8 +81,7 @@
   "directory": "chars/char5",
   "image": "Covers/char5.png",
   "pmx": "Fubuki_Hi_0.7.pmx",
-  "base": "https://carlutic.github.io/paperplane_34/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_34/"
  },
  {
   "id": 190360,
@@ -101,7 +95,6 @@
   "directory": "chars/char6",
   "image": "Covers/char6.png",
   "pmx": "黑馆晴奈(Haruna) Ver 1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_34/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_34/"
  }
 ]
